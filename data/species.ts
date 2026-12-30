@@ -108,12 +108,36 @@ export const SPECIES: Species[] = [
     sprite_scale: 0.7,
   },
 
-  // --- Added for Yellowstone (no custom art yet — SpeciesSprite falls back) ---
-  { id: "american_bison", common_name: "American Bison", scientific_name: "Bison bison", family: "Bovidae" },
-  { id: "elk", common_name: "Elk", scientific_name: "Cervus canadensis", family: "Cervidae" },
+  // --- Added for Yellowstone (those without art yet fall back in SpeciesSprite) ---
+  {
+    id: "american_bison",
+    common_name: "American Bison",
+    scientific_name: "Bison bison",
+    family: "Bovidae",
+    discovered_image: require("../assets/species/american_bison_discovered.png"),
+    silhouette_shape_image: require("../assets/species/american_bison_silhouette_shape.png"),
+    question_mark_image: require("../assets/species/american_bison_question_mark.png"),
+  },
+  {
+    id: "elk",
+    common_name: "Elk",
+    scientific_name: "Cervus canadensis",
+    family: "Cervidae",
+    discovered_image: require("../assets/species/elk_discovered.png"),
+    silhouette_shape_image: require("../assets/species/elk_silhouette_shape.png"),
+    question_mark_image: require("../assets/species/elk_question_mark.png"),
+  },
   { id: "grizzly_bear", common_name: "Grizzly Bear", scientific_name: "Ursus arctos horribilis", family: "Ursidae" },
   { id: "gray_wolf", common_name: "Gray Wolf", scientific_name: "Canis lupus", family: "Canidae" },
-  { id: "pronghorn", common_name: "Pronghorn", scientific_name: "Antilocapra americana", family: "Antilocapridae" },
+  {
+    id: "pronghorn",
+    common_name: "Pronghorn",
+    scientific_name: "Antilocapra americana",
+    family: "Antilocapridae",
+    discovered_image: require("../assets/species/pronghorn_discovered.png"),
+    silhouette_shape_image: require("../assets/species/pronghorn_silhouette_shape.png"),
+    question_mark_image: require("../assets/species/pronghorn_question_mark.png"),
+  },
   { id: "moose", common_name: "Moose", scientific_name: "Alces alces", family: "Cervidae" },
   { id: "bighorn_sheep", common_name: "Bighorn Sheep", scientific_name: "Ovis canadensis", family: "Bovidae" },
   {
@@ -121,6 +145,9 @@ export const SPECIES: Species[] = [
     common_name: "Yellow-bellied Marmot",
     scientific_name: "Marmota flaviventris",
     family: "Sciuridae",
+    discovered_image: require("../assets/species/yellow_bellied_marmot_discovered.png"),
+    silhouette_shape_image: require("../assets/species/yellow_bellied_marmot_silhouette_shape.png"),
+    question_mark_image: require("../assets/species/yellow_bellied_marmot_question_mark.png"),
   },
 
   // --- Added for BREC's Baton Rouge Zoo (no custom art yet) ---
